@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Wali Ullah - Data Analyst specializing in SQL, Python, Power BI. Delivering measurable business impact through advanced analytics and BI dashboards in Riyadh, Saudi Arabia.">
+    <meta name="keywords" content="Data Analyst Riyadh, SQL Developer, Power BI Expert, Business Intelligence Specialist, Python Data Analyst">
+    <title>Wali Ullah | Data Analyst | Business Intelligence Specialist</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Theme Toggle -->
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <svg class="sun-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <circle cx="10" cy="10" r="4" fill="currentColor"/>
+            <path d="M10 0v3M10 17v3M20 10h-3M3 10H0M16.364 3.636l-2.121 2.121M5.757 14.243l-2.121 2.121M16.364 16.364l-2.121-2.121M5.757 5.757L3.636 3.636" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <svg class="moon-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z" fill="currentColor"/>
+        </svg>
+    </button>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">W<span class="logo-dot">.</span>U</a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <canvas id="dataViz"></canvas>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1 class="hero-name">Wali Ullah</h1>
+                <p class="hero-label">Data Analyst | Business Intelligence Specialist</p>
+                <h2 class="hero-title">
+                    Turning Data Into Revenue,<br>
+                    <span class="gradient-text">Efficiency, and Measurable</span><br>
+                    Business Impact.
+                </h2>
+                <p class="hero-subtitle">
+                    Data Analyst with 3.5+ years of experience delivering multimillion-dollar cost savings, 
+                    retention growth, and KPI optimization through advanced analytics, SQL engineering, 
+                    and Power BI dashboard automation.
+                </p>
+                <div class="hero-meta">
+                    <div class="meta-item">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M8 0C5.24 0 3 2.24 3 5c0 3.75 5 11 5 11s5-7.25 5-11c0-2.76-2.24-5-5-5zm0 7a2 2 0 110-4 2 2 0 010 4z" fill="currentColor"/>
+                        </svg>
+                        <span>Riyadh, Saudi Arabia</span>
+                    </div>
+                    <div class="meta-item">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M2.5 3A1.5 1.5 0 001 4.5v7A1.5 1.5 0 002.5 13h11a1.5 1.5 0 001.5-1.5v-7A1.5 1.5 0 0013.5 3h-11zm0 1h11a.5.5 0 01.5.5v.585l-5.777 3.251a.5.5 0 01-.446 0L2 5.085V4.5a.5.5 0 01.5-.5z" fill="currentColor"/>
+                        </svg>
+                        <span>waliullahk98@outlook.com</span>
+                    </div>
+                    <div class="meta-item">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z" fill="currentColor"/>
+                        </svg>
+                        <a href="https://github.com/WaliDataPro" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="https://drive.google.com/uc?export=download&id=1Sgn4cCGslJssCmhGLBQV_V3CKh_G0vVc" class="btn btn-secondary">Download CV</a>
+                    <a href="#contact" class="btn btn-tertiary">Contact Me</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Metrics Section -->
+    <section class="metrics">
+        <div class="container">
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-value" data-target="3.7">0</div>
+                    <div class="metric-label">Million Dollars<br>Annual Savings</div>
+                </div>
+
+                 
+                <div class="metric-card">
+                    <div class="metric-value" data-target="12">0</div>
+                    <div class="metric-label">Cost Reduction<br>Percentage</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value" data-target="25">0</div>
+                    <div class="metric-label">NPS Growth<br>Achieved</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value" data-target="50">0</div>
+                    <div class="metric-label">SKU Defect<br>Reduction</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value" data-target="20">0</div>
+                    <div class="metric-label">Retention<br>Increase</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value" data-target="10">0</div>
+                    <div class="metric-label">GMV Growth<br>in 3 Months</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">About Me</span>
+                <h2 class="section-title">From Raw Data to Strategic Decisions</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Wali Ullah is a results-driven Data Analyst with over 3.5 years of experience in logistics, 
+                        operations, and customer analytics. He specializes in SQL, Python, and Power BI to transform 
+                        complex datasets into executive-level insights.
+                    </p>
+                    <p>
+                        He has delivered $3.7M in annual savings through logistics optimization, improved operational 
+                        KPIs from 85% to 95%, increased customer retention by over 20%, and enhanced forecasting 
+                        accuracy through automated BI systems.
+                    </p>
+                    <p>
+                        His work focuses on bridging the gap between technical analytics and strategic business decisions, 
+                        turning data into actionable insights that drive measurable growth and operational efficiency.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Professional Journey</span>
+                <h2 class="section-title">Experience</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">Oct 2023 – Dec 2025</div>
+                        <h3 class="timeline-title">Data Analyst</h3>
+                        <div class="timeline-company">MedznMore</div>
+                        <ul class="timeline-list">
+                            <li>Built B2C operational processes from scratch, improving customer experience</li>
+                            <li>Designed nationwide Operations Dashboard increasing KPI achievement from 85% to 95%</li>
+                            <li>Increased GMV by 10% within three months via targeted data-driven campaigns</li>
+                            <li>Developed advanced SQL queries in Redash for full KPI visibility</li>
+                            <li>Improved quarterly retention by 13.5% using customer insights dashboards</li>
+                            <li>Covered 10% of logistics costs through delivery fee optimization analysis</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">Aug 2022 – Oct 2023</div>
+                        <h3 class="timeline-title">Associate Operations Analyst</h3>
+                        <div class="timeline-company">Foodpanda (DeliveryHero)</div>
+                        <ul class="timeline-list">
+                            <li>Developed regional BI dashboards for executive-level operational visibility</li>
+                            <li>Improved NPS by 25%</li>
+                            <li>Reduced SKU defect rates by 50%</li>
+                            <li>Delivered Rs. 31M OPEX and Rs. 15M CAPEX savings through operational optimization</li>
+                            <li>Increased customer retention by 20% using cohort and behavioral analysis</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Portfolio</span>
+                <h2 class="section-title">Featured Projects</h2>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                                <path d="M3 3h18v18H3V3zm2 2v14h14V5H5z" fill="currentColor"/>
+                                <path d="M7 17l3-5 2 3 3-6 2 3v5H7z" fill="currentColor" opacity="0.6"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Hospitality Revenue Dashboard</h3>
+                        <p class="project-description">
+                            Comprehensive Power BI dashboard for revenue forecasting and occupancy analysis. 
+                            Implemented DAX measures for dynamic KPI tracking and trend analysis.
+                        </p>
+                        <div class="project-tools">
+                            <span class="tool-tag">Power BI</span>
+                            <span class="tool-tag">DAX</span>
+                            <span class="tool-tag">Forecasting</span>
+                        </div>
+                        <div class="project-outcome">
+                            <strong>Outcome:</strong> Enabled data-driven pricing strategies and capacity optimization
+                        </div>
+                        <a href="https://github.com/WaliDataPro" target="_blank" class="project-link">
+                            View on GitHub
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M6 3l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="8" r="3" fill="currentColor"/>
+                                <path d="M6 18c0-3.314 2.686-6 6-6s6 2.686 6 6v2H6v-2z" fill="currentColor" opacity="0.6"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">HR Analytics Dashboard</h3>
+                        <p class="project-description">
+                            Interactive dashboard analyzing employee performance, attrition patterns, and workforce 
+                            metrics. Built with advanced ETL processes and data modeling.
+                        </p>
+                        <div class="project-tools">
+                            <span class="tool-tag">Power BI</span>
+                            <span class="tool-tag">ETL</span>
+                            <span class="tool-tag">Data Modeling</span>
+                        </div>
+                        <div class="project-outcome">
+                            <strong>Outcome:</strong> Reduced attrition insights and improved hiring efficiency
+                        </div>
+                        <a href="https://github.com/WaliDataPro" target="_blank" class="project-link">
+                            View on GitHub
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M6 3l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                                <path d="M3 14l3-3 4 4 5-7 6 3" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="9" cy="15" r="1" fill="currentColor"/>
+                                <circle cx="6" cy="11" r="1" fill="currentColor"/>
+                                <circle cx="14" cy="8" r="1" fill="currentColor"/>
+                                <circle cx="21" cy="11" r="1" fill="currentColor"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Sales Performance Dashboard</h3>
+                        <p class="project-description">
+                            Real-time sales tracking dashboard with cohort analysis and customer segmentation. 
+                            Automated KPI monitoring and performance benchmarking.
+                        </p>
+                        <div class="project-tools">
+                            <span class="tool-tag">SQL</span>
+                            <span class="tool-tag">Power BI</span>
+                            <span class="tool-tag">KPI Tracking</span>
+                        </div>
+                        <div class="project-outcome">
+                            <strong>Outcome:</strong> Identified high-value segments and optimized sales strategies
+                        </div>
+                        <a href="https://github.com/WaliDataPro" target="_blank" class="project-link">
+                            View on GitHub
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M6 3l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                                <rect x="3" y="8" width="18" height="13" rx="2" stroke="currentColor" stroke-width="2" fill="none"/>
+                                <path d="M7 8V6a5 5 0 0110 0v2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Customer Insights Dashboard</h3>
+                        <p class="project-description">
+                            Comprehensive customer behavior analysis using cohort analysis, RFM segmentation, 
+                            and churn prediction models. Advanced SQL queries for data extraction.
+                        </p>
+                        <div class="project-tools">
+                            <span class="tool-tag">Python</span>
+                            <span class="tool-tag">SQL</span>
+                            <span class="tool-tag">Cohort Analysis</span>
+                        </div>
+                        <div class="project-outcome">
+                            <strong>Outcome:</strong> 20% improvement in customer retention through targeted campaigns
+                        </div>
+                        <a href="https://github.com/WaliDataPro" target="_blank" class="project-link">
+                            View on GitHub
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M6 3l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                                <path d="M3 18h18M3 12h18M3 6h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M7 10l3 3-3 3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Car Sales Analytics Dashboard</h3>
+                        <p class="project-description">
+                            Interactive automotive sales dashboard with market trend analysis and inventory optimization. 
+                            ETL pipelines for data cleaning and transformation.
+                        </p>
+                        <div class="project-tools">
+                            <span class="tool-tag">Power BI</span>
+                            <span class="tool-tag">ETL</span>
+                            <span class="tool-tag">Data Cleaning</span>
+                        </div>
+                        <div class="project-outcome">
+                            <strong>Outcome:</strong> Optimized inventory levels and improved sales forecasting accuracy
+                        </div>
+                        <a href="https://github.com/WaliDataPro" target="_blank" class="project-link">
+                            View on GitHub
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M6 3l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section class="tech-stack">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Skills & Expertise</span>
+                <h2 class="section-title">Tech Stack</h2>
+                <p class="section-subtitle">Transforming complex data into actionable insights with industry-leading tools and technologies</p>
+            </div>
+            
+            <div class="tech-showcase">
+                <!-- Data Engineering -->
+                <div class="tech-category-card">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                                <path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <circle cx="20" cy="6" r="1" fill="currentColor"/>
+                                <circle cx="20" cy="12" r="1" fill="currentColor"/>
+                                <circle cx="20" cy="18" r="1" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <h3 class="category-title">Data Engineering</h3>
+                    </div>
+                    <div class="tech-items-grid">
+                        <div class="tech-item-card">
+                            <div class="tech-logo">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <path d="M12 2L2 7v10c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-10-5z" fill="currentColor" opacity="0.2"/>
+                                    <path d="M12 2L2 7v10c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-10-5z" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M8 11l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div class="tech-info">
+                                <h4>SQL</h4>
+                                <p>Advanced queries & optimization</p>
+                            </div>
+                        </div>
+                        <div class="tech-item-card">
+                            <div class="tech-logo">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <path d="M3 3h7v7H3V3zm11 0h7v7h-7V3zM3 14h7v7H3v-7zm11 0h7v7h-7v-7z" fill="currentColor" opacity="0.2"/>
+                                    <path d="M3 3h7v7H3V3zm11 0h7v7h-7V3zM3 14h7v7H3v-7zm11 0h7v7h-7v-7z" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M7 6.5L7 7.5M17 6.5L17 7.5M7 16.5L7 17.5M17 16.5L17 17.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <div class="tech-info">
+                                <h4>ETL</h4>
+                                <p>Data pipeline automation</p>
+                            </div>
+                        </div>
+                        <div class="tech-item-card">
+                            <div class="tech-logo">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <path d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <circle cx="12" cy="7" r="2" fill="currentColor"/>
+                                </svg>
+                            </div>
+                            <div class="tech-info">
+                                <h4>Data Modeling</h4>
+                                <p>Schema design & relationships</p>
+                            </div>
+                        </div>
+                        <div class="tech-item-card">
+                            <div class="tech-logo">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <path d="M12 2v20M17 7l-5-5-5 5M7 17l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <circle cx="12" cy="12" r="3" fill="currentColor" opacity="0.2"/>
+                                </svg>
+                            </div>
+                            <div class="tech-info">
+                                <h4>Data Cleaning</h4>
+                                <p>Quality assurance & validation</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Analytics & BI -->
+                <div class="tech-category-card featured">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                                <path d="M9 3v18M3 9h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M3 15l6-6 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="category-title">Analytics & Business Intelligence</h3>
+                    </div>
+                    <div class="tech-items-grid">
+                        <div class="tech-item-card">
+                            <div class="tech-logo power-bi">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <rect x="2" y="6" width="4" height="14" fill="#F2C811" rx="1"/>
+                                    <rect x="8" y="2" width="4" height="18" fill="#F2C811" rx="1"/>
+                                    <rect x="14" y="10" width="4" height="10" fill="#F2C811" rx="1"/>
+                                    <rect x="20" y="4" width="2" height="16" fill="#E97627" rx="1"/>
+                                </svg>
+                            </div>
+                            <div class="tech-info">
+                                <h4>Power BI</h4>
+                                <p>Interactive dashboards & reports</p>
+                                <span class="proficiency">Expert</span>
+                            </div>
+                        </div>
+                        <div class="tech-item-card">
+                            <div class="tech-logo">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <path d="M7 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M3 3h18v18H3V3z" stroke="currentColor" stroke-width="2"/>
+                                    <text x="12" y="14" text-anchor="middle" font-size="8" font-weight="bold" fill="currentColor">DAX</text>
+                                </svg>
+                            </div>
+                            <div class="tech-info">
+                                <h4>DAX</h4>
+                                <p>Complex calculations & measures</p>
+                                <span class="proficiency">Expert</span>
+                            </div>
+                        </div>
+                        <div class="tech-item-card">
+                            <div class="tech-logo">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <rect x="3" y="3" width="18" height="18" rx="2" fill="currentColor" opacity="0.1"/>
+                                    <path d="M3 7h18M7 3v4M17 3v4M3 11h18M3 15h18" stroke="currentColor" stroke-width="2"/>
+                                    <circle cx="8" cy="13" r="1" fill="currentColor"/>
+                                    <circle cx="12" cy="13" r="1" fill="currentColor"/>
+                                    <circle cx="16" cy="13" r="1" fill="currentColor"/>
+                                    <circle cx="8" cy="17" r="1" fill="currentColor"/>
+                                    <circle cx="12" cy="17" r="1" fill="currentColor"/>
+                                </svg>
+                            </div>
+                            <div class="tech-info">
+                                <h4>KPI Dashboards</h4>
+                                <p>Real-time metrics tracking</p>
+                            </div>
+                        </div>
+                        <div class="tech-item-card">
+                            <div class="tech-logo">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <path d="M3 3v18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M7 14l4-4 3 3 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <circle cx="7" cy="14" r="2" fill="currentColor"/>
+                                    <circle cx="11" cy="10" r="2" fill="currentColor"/>
+                                    <circle cx="14" cy="13" r="2" fill="currentColor"/>
+                                    <circle cx="20" cy="7" r="2" fill="currentColor"/>
+                                </svg>
+                            </div>
+                            <div class="tech-info">
+                                <h4>Forecasting</h4>
+                                <p>Predictive analytics & trends</p>
+                            </div>
+                        </div>
+                        <div class="tech-item-card">
+                            <div class="tech-logo">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <path d="M12 2L4 6v6c0 5.55 3.84 10.74 8 12 4.16-1.26 8-6.45 8-12V6l-8-4z" fill="currentColor" opacity="0.1"/>
+                                    <path d="M12 2L4 6v6c0 5.55 3.84 10.74 8 12 4.16-1.26 8-6.45 8-12V6l-8-4z" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M9 12h6M12 9v6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <div class="tech-info">
+                                <h4>A/B Testing</h4>
+                                <p>Experimentation & validation</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Programming -->
+                <div class="tech-category-card">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                                <path d="M8 8l-4 4 4 4M16 8l4 4-4 4M12 4L8 20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="category-title">Programming</h3>
+                    </div>
+                    <div class="tech-items-grid">
+                        <div class="tech-item-card">
+                            <div class="tech-logo python">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <path d="M12 2c-1.5 0-2.8.2-3.8.6C7.2 3 6.5 3.6 6 4.5 5.5 5.3 5.3 6.3 5.3 7.5v2.3h6.4v.8H5.3c-1.2 0-2.2.7-2.5 2-.4 1.5-.4 2.5 0 4 .3 1.1 1 1.9 2.2 1.9h1.4v-1.9c0-1.4 1.2-2.6 2.5-2.6h6.4c1.2 0 2.1-.9 2.1-2.1V7.5c0-1.1-.3-2.1-.9-2.8-.6-.8-1.5-1.3-2.7-1.5-.7-.2-1.5-.2-2.1-.2zm-1 1.5c.4 0 .8.3.8.8 0 .4-.4.8-.8.8-.5 0-.8-.4-.8-.8 0-.5.3-.8.8-.8z" fill="#3776AB"/>
+                                    <path d="M18.7 8.5v1.9c0 1.4-1.2 2.6-2.5 2.6h-6.4c-1.2 0-2.1.9-2.1 2.1v4.3c0 1.1.3 2.1.9 2.8.6.8 1.5 1.3 2.7 1.5 1.4.3 2.8.3 4.1 0 1.2-.3 1.9-.9 2.5-1.8.5-.8.7-1.8.7-3v-2.3h-6.4v-.8h8.5c1.2 0 1.6-.8 2-2 .4-1.2.4-2.4 0-4-.3-1.1-1-1.9-2-1.9h-1.5zm-1.4 11.2c.4 0 .8.3.8.8 0 .4-.4.8-.8.8-.5 0-.8-.4-.8-.8 0-.5.3-.8.8-.8z" fill="#FFD43B"/>
+                                </svg>
+                            </div>
+                            <div class="tech-info">
+                                <h4>Python</h4>
+                                <p>Data analysis & automation</p>
+                                <span class="proficiency">Advanced</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Business Intelligence -->
+                <div class="tech-category-card">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                                <path d="M12 6v6l4 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="category-title">Business Intelligence</h3>
+                    </div>
+                    <div class="tech-items-grid">
+                        <div class="tech-item-card">
+                            <div class="tech-logo">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <path d="M3 3h18v18H3V3z" stroke="currentColor" stroke-width="2"/>
+                                    <text x="12" y="15" text-anchor="middle" font-size="10" font-weight="bold" fill="currentColor">$</text>
+                                    <path d="M3 8h18M8 3v18" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                            </div>
+                            <div class="tech-info">
+                                <h4>Cost Analysis</h4>
+                                <p>Financial optimization</p>
+                            </div>
+                        </div>
+                        <div class="tech-item-card">
+                            <div class="tech-logo">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M7 8h10M7 12h10M7 16h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <div class="tech-info">
+                                <h4>Planning & Budgeting</h4>
+                                <p>Strategic financial planning</p>
+                            </div>
+                        </div>
+                        <div class="tech-item-card">
+                            <div class="tech-logo">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                                    <circle cx="12" cy="12" r="6" fill="currentColor" opacity="0.2"/>
+                                    <circle cx="12" cy="12" r="3" fill="currentColor"/>
+                                    <path d="M12 2v4M12 18v4M2 12h4M18 12h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <div class="tech-info">
+                                <h4>Cohort Analysis</h4>
+                                <p>Customer behavior insights</p>
+                            </div>
+                        </div>
+                        <div class="tech-item-card">
+                            <div class="tech-logo">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="currentColor" opacity="0.2"/>
+                                    <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div class="tech-info">
+                                <h4>Performance Optimization</h4>
+                                <p>Efficiency & KPI improvement</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section class="education">
+        <div class="container">
+            <div class="education-grid">
+                <div class="education-col">
+                    <div class="section-header">
+                        <span class="section-label">Credentials</span>
+                        <h2 class="section-title">Certifications</h2>
+                    </div>
+                    <div class="cert-list">
+                        <div class="cert-item">
+                            <div class="cert-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="cert-name">Data Analytics Using Python</div>
+                                <div class="cert-org">Coursera</div>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <div class="cert-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="cert-name">Data Analytics</div>
+                                <div class="cert-org">DECODE Training Program</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="education-col">
+                    <div class="section-header">
+                        <span class="section-label">Academic Background</span>
+                        <h2 class="section-title">Education</h2>
+                    </div>
+                    <div class="edu-list">
+                        <div class="edu-item">
+                            <div class="edu-degree">Master of Science</div>
+                            <div class="edu-details">2019 – 2021 · Peshawar, Pakistan</div>
+                        </div>
+                        <div class="edu-item">
+                            <div class="edu-degree">Diploma in Information Technology</div>
+                            <div class="edu-details">2015 – 2016 · Peshawar, Pakistan</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="section-header">
+                        <span class="section-label">Get In Touch</span>
+                        <h2 class="section-title">Let's Build Data-Driven<br>Growth Together.</h2>
+                    </div>
+                    <p class="contact-text">
+                        Ready to transform your data into actionable insights? Let's discuss how I can help 
+                        drive measurable impact for your organization.
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-detail">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M10 0C6.55 0 3.75 2.8 3.75 6.25c0 4.688 6.25 13.75 6.25 13.75s6.25-9.063 6.25-13.75C16.25 2.8 13.45 0 10 0zm0 8.75a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" fill="currentColor"/>
+                            </svg>
+                            <div>
+                                <div class="detail-label">Location</div>
+                                <div class="detail-value">Riyadh, Saudi Arabia</div>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M3.125 3.75A1.875 1.875 0 001.25 5.625v8.75a1.875 1.875 0 001.875 1.875h13.75a1.875 1.875 0 001.875-1.875v-8.75a1.875 1.875 0 00-1.875-1.875H3.125zm0 1.25h13.75c.345 0 .625.28.625.625v.732l-7.222 4.064a.625.625 0 01-.556 0L2.5 6.357V5.625c0-.345.28-.625.625-.625z" fill="currentColor"/>
+                            </svg>
+                            <div>
+                                <div class="detail-label">Email</div>
+                                <div class="detail-value">waliullahk98@outlook.com</div>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M2 3.5A1.5 1.5 0 013.5 2h2.382a1 1 0 01.894.553l1.448 2.896a1 1 0 01-.225 1.152l-1.147 1.148a.5.5 0 00-.1.548 12.4 12.4 0 004.35 4.35.5.5 0 00.548-.1l1.148-1.147a1 1 0 011.152-.225l2.896 1.448a1 1 0 01.553.894V16.5A1.5 1.5 0 0115 18a13.5 13.5 0 01-13.5-13.5.5A1.5 1.5 0 012 3.5z" fill="currentColor"/>
+                            </svg>
+                            <div>
+                                <div class="detail-label">Phone</div>
+                                <div class="detail-value">+966 53 113 9417</div>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path fill-rule="evenodd" d="M10 0C4.475 0 0 4.475 0 10c0 4.425 2.863 8.163 6.838 9.489.5.092.682-.217.682-.482 0-.237-.008-1.025-.013-1.863-2.512.546-3.163-.613-3.364-1.175-.113-.288-.6-1.175-1.025-1.413-.35-.188-.85-.65-.013-.662.788-.013 1.35.725 1.538 1.025.9 1.512 2.338 1.087 2.912.825.088-.65.35-1.087.638-1.337-2.225-.25-4.55-1.113-4.55-4.938 0-1.088.388-1.987 1.025-2.688-.1-.25-.45-1.275.1-2.65 0 0 .837-.262 2.75 1.025A9.28 9.28 0 0110 4.836c.85.004 1.705.115 2.504.338 1.912-1.3 2.75-1.024 2.75-1.024.55 1.375.2 2.4.1 2.65.637.7 1.025 1.587 1.025 2.687 0 3.838-2.337 4.688-4.562 4.938.362.312.675.912.675 1.85 0 1.337-.013 2.412-.013 2.75 0 .262.188.58.688.48A10.016 10.016 0 0020 10c0-5.525-4.475-10-10-10z" fill="currentColor"/>
+                            </svg>
+                            <div>
+                                <div class="detail-label">GitHub</div>
+                                <div class="detail-value">
+                                    <a href="https://github.com/WaliDataPro" target="_blank" rel="noopener">WaliDataPro</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Wali Ullah. All rights reserved.</p>
+                <p>Data Analyst | Business Intelligence Specialist | Riyadh, Saudi Arabia</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
